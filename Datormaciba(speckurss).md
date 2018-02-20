@@ -4,3 +4,6 @@ Welcome to the DMI wiki!
 
 
 ![](https://github.com/Maksims222/DMI/blob/master/Courses%20completed.jpg?raw=true)
+
+2.Majas darbs.(ShareLaTeX)
+https://ru.sharelatex.com/project/5a83ec56790aab308cf56dfa

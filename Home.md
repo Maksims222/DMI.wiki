@@ -1,1 +1,1 @@
-Welcome to the DMI wiki!
+![](Courses completed)Welcome to the DMI wiki!

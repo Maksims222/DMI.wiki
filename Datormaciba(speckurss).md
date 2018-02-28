@@ -7,3 +7,7 @@ Welcome to the DMI wiki!
 ![](https://github.com/Maksims222/DMI/blob/master/r%20course.png?raw=true)
 2.Majas darbs.(ShareLaTeX)
 https://ru.sharelatex.com/project/5a83ec56790aab308cf56dfa
+
+
+3.Klasses darbs  .(2 grafiki)
+https://www.sharelatex.com/read/ktwrzwxfpvss

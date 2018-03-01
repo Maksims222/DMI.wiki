@@ -11,3 +11,7 @@ https://ru.sharelatex.com/read/yqwmzshkcvbn
 
 3.Klasses darbs  .(2 grafiki)
 https://www.sharelatex.com/read/ktwrzwxfpvss
+
+4.Majas darbs.(01.03.18)
+https://www.sharelatex.com/read/hptjzymkwbhr
+
